@@ -15,22 +15,22 @@ exclude = ["tests"]
 [dependencies]
 async-trait = "0.1"
 futures-util = "0.3"
-http = "1.5"
+http = "1.6"
 jsonwebtoken = { version = "12.0", default-features = false }
 log = { workspace = true }
 mockall_double = "0.3"
-pin-project = "1.1"
+pin-project = "1.2"
 reqwest = { version = "0.13", default-features = false, features = ["json"] }
 serde = "1.0"
 serde_json = "1.0"
-serde_with = "3.24"
+serde_with = "3.25"
 tokio = { workspace = true, features = ["rt", "sync", "time"] }
 tower = { workspace = true }
 url = { version = "2.5", features = ["serde"] }
 
 [dev-dependencies]
 http-body-util = "0.1.5"
-bytes = "1.12.1"
+bytes = "1.12.2"
 jsonwebtoken = { version = "12.0.0", default-features = false, features = ["use_pem"] }
 lazy_static = "1.5.1"
 mockall = "0.15.0"
